@@ -1,0 +1,10 @@
+# PolearmMark.py - direct runtime dependencies
+# Python >= 3.9; a local graphical desktop is required.
+# Install: python -m pip install -r requirements.txt
+# PyQt5 5.15 provides the QComboBox placeholder API used by this program.
+# pip resolves package dependencies and versions for the active interpreter.
+# Keep only one OpenCV distribution in the environment.
+PyQt5>=5.15,<6
+opencv-python
+Pillow
+numpy
